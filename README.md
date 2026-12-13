@@ -67,6 +67,7 @@ This is a curated list of projects that are using grammY. Anyone is welcome to t
 ## Learning Resources
 
 - [Desarrollo de bots de Telegram en TypeScript](https://www.youtube.com/playlist?list=PL7q-McYJyHlip2-k4RW1nDxJWsFuO4nO1) - A free course in Spanish on creating bots using grammY.
+- [Accept Telegram Stars payments in a grammY bot](https://dev.to/kg_botdesk/how-to-accept-telegram-stars-payments-in-a-grammy-bot-typescript-36n1) - TypeScript guide to Stars invoices, pre-checkout checks, refunds and testing.
 
 ## Plugins
 
