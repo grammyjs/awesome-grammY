@@ -53,6 +53,7 @@ This is a curated list of projects that are using grammY. Anyone is welcome to t
 - [DeltaUniverse/peerUser](https://github.com/DeltaUniverse/peerUser) - Auto-Delete Incoming Private Messages. [ᴜsᴇ](https://t.me/peerUserbot)
 - [theluckystrike/telegram-reminder-bot](https://github.com/theluckystrike/telegram-reminder-bot) - Set and manage reminders in Telegram chats, running on Cloudflare Workers. [ᴜsᴇ](https://t.me/NudgeRemindBot)
 - [@QuizAnythingBot](https://t.me/QuizAnythingBot) - AI trivia on any topic in 12 languages, played live in groups with native quiz polls, a timer and a leaderboard.
+- [@meetcal_bot](https://t.me/meetcal_bot) - Schedule meetings in Telegram with booking links, Google Calendar sync and group scheduling.
 
 ## Templates
 
