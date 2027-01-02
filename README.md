@@ -64,6 +64,7 @@ This is a curated list of projects that are using grammY. Anyone is welcome to t
 - [PonomareVlad/grammYVercelEdge](https://github.com/PonomareVlad/grammYVercelEdge) - Template for [Vercel Edge Functions](https://vercel.com/docs/concepts/functions/edge-functions).
 - [Borodutch/telegram-bot-starter](https://github.com/Borodutch/telegram-bot-starter) - Telegram bot starter based on grammY.
 - [xditya/GrammyCloneableBot](https://github.com/xditya/GrammyCloneableBot) - A template for bots that can be cloned.
+- [ethancain5530/stabledomains-telegram-bot](https://github.com/ethancain5530/stabledomains-telegram-bot) - A grammY bot template for searching domain names and starting domain orders, with a test mode.
  
 ## Learning Resources
 
